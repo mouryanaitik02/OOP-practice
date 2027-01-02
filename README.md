@@ -29,6 +29,16 @@ A student marks management project that demonstrates how Python classes can be u
 - Encapsulation
 - Getters and Setters
 
+  ### **2. Library Management**
+  A library management project that demonstrates how Python classes can be used to manage members, members's information, and books information in the library.
+  **Concepts Practised**
+  
+  - Classes and Objects
+  - Instance Attributes
+  - Methods
+  - Conditional Statement
+  - Encapsulation
+
 ## 🛠️ Technologies Used
 
 - Python 3
