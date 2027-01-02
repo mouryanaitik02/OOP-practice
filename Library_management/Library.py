@@ -52,7 +52,7 @@ class Member:
 
     
         
-b1=Book(6971,"Love is in Draft","Pearl Ferrao",2)
+b1=Book(6971,"Ikigai","Héctor García",2)
 m1=Member(101,"Naitik")
 # print(m1.borrow_book(b1))
 print(b1.avl_copies)
